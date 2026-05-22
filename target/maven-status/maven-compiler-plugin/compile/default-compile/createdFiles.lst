@@ -1,0 +1,8 @@
+com\day4proj2\exceptions\InvalidAgeException.class
+com\day4proj2\models\User.class
+com\day4proj2\App.class
+com\day4proj2\Main.class
+com\day4proj2\services\TicketService.class
+com\day4proj2\util\LoggerUtil.class
+com\day4proj2\exceptions\InvalidTitleException.class
+com\day4proj2\models\Ticket.class
